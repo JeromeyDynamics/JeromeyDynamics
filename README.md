@@ -7,10 +7,6 @@ I may like robots
 
 ## Skills & Technologies
 
-[![My Skills](https://skillicons.dev/icons?i=java,cpp,c,html,css,js,ts,rust,godot,unity,arduino,raspberrypi,ros,androidstudio,github,git,pytorch,kotlin,windows,linux,ubuntu,tailwind,nextjs,d3,flutter,postgres,react,py,dart,cs,prisma,vercel,opencv,idea,clion,pycharm,webstorm,visualstudio,vscode&perline=8)](https://skillicons.dev)
-
-## Skills & Technologies
-
 ### Programming
 
 [![Programming](https://skillicons.dev/icons?i=java,py,cpp,c,ts,js,html,css)](https://skillicons.dev)
