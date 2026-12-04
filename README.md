@@ -9,29 +9,39 @@ I may like robots
 
 [![My Skills](https://skillicons.dev/icons?i=java,cpp,c,html,css,js,ts,rust,godot,unity,arduino,raspberrypi,ros,androidstudio,github,git,pytorch,kotlin,windows,linux,ubuntu,tailwind,nextjs,d3,flutter,postgres,react,py,dart,cs,prisma,vercel,opencv,idea,clion,pycharm,webstorm,visualstudio,vscode&perline=8)](https://skillicons.dev)
 
-## Top Projects
+## Skills & Technologies
 
-- [**Snake-Vs-Snake-Game-AI**](https://github.com/JeromeyDynamics/Snake-Vs-Snake-Game-AI): 2 AI snakes play a retro recreation of snake and get better every time it resets as they battle for points. Language: Python.
-- [**AquaArjard2025**](https://github.com/JeromeyDynamics/AquaArjard2025): FRC Metuchen Momentum 2025 Robot. Language: Java.
-- [**Auto-Clicker-App**](https://github.com/JeromeyDynamics/Auto-Clicker-App): A simple auto-clicker application with customizable settings. Language: Java.
+### Programming
 
-## GitHub Stats
+[![Programming](https://skillicons.dev/icons?i=java,py,cpp,c,ts,js,html,css)](https://skillicons.dev)
+
+### Robotics & Engineering
+
+[![Robotics](https://skillicons.dev/icons?i=ros,arduino,raspberrypi,pytorch,opencv)](https://skillicons.dev)
+
+**Other technologies:** WPILib · CTRE Phoenix 6 · REVLib · AdvantageKit · CAN Bus · 3D Printing
+
+### Development Tools
+
+[![Tools](https://skillicons.dev/icons?i=git,github,linux,ubuntu,vscode,idea,firebase)](https://skillicons.dev)
+
+## Current Projects
+
+| Project | Description |
+| --- | --- |
+| **G.A.R.Y.** | A quadruped robot exploring catastrophic forgetting in machine learning. |
+| **FRC Team 7587** | Competition robotics, autonomous systems, motor control, and electrical design. |
+| **7587 Programming Docs** | A programming documentation website designed to help students learn FRC development. |
+| [**AquaArjard2025**](https://github.com/JeromeyDynamics/AquaArjard2025) | Team 7587's 2025 competition robot. |
+| [**Snake-Vs-Snake AI**](https://github.com/JeromeyDynamics/Snake-Vs-Snake-Game-AI) | Two competing AI agents learning to play Snake. |
+
+## GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JeromeyDynamics&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=JeromeyDynamics&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=JeromeyDynamics&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JeromeyDynamics&theme=dracula" />
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JeromeyDynamics&theme=dracula" />
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JeromeyDynamics&theme=dracula" />
 </div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app?username=JeromeyDynamics&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JeromeyDynamics&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
-  <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.roboticgizmos.com%2Fwp-content%2Fuploads%2F2020%2F12%2F30%2FBoston-Dynamics-Robots.gif&f=1&nofb=1&ipt=6ac0aa8b8fa1918193cac4346b316831e870366ad38c3f09700f6ec7a984b4d6"  />
-</div>
-
-## Certifications
-
-- [PCEP](https://www.credly.com/badges/cca15837-82ec-4edd-9369-02bbe5983f44) - Python Institute, 2024
 
 ## Connect with Me
 
