@@ -31,13 +31,22 @@ I may like robots
 | [**AquaArjard2025**](https://github.com/JeromeyDynamics/AquaArjard2025) | Team 7587's 2025 competition robot. |
 | [**Snake-Vs-Snake AI**](https://github.com/JeromeyDynamics/Snake-Vs-Snake-Game-AI) | Two competing AI agents learning to play Snake. |
 
-## GitHub Activity
+## GitHub Stats
 
-<div align="center">
-  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JeromeyDynamics&theme=dracula" />
-  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JeromeyDynamics&theme=dracula" />
-  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JeromeyDynamics&theme=dracula" />
-</div>
+<p align="center">
+  <a href="https://github.com/JeromeyDynamics?tab=overview">
+    <img width="48%" alt="JeromeyDynamics’ public GitHub stats"
+         src="./profile-summary-card-output/github_dark/3-stats.svg" />
+  </a>
+  <a href="https://github.com/JeromeyDynamics?tab=repositories">
+    <img width="48%" alt="Languages by repository"
+         src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JeromeyDynamics?tab=repositories">Browse my repositories →</a>
+</p>
 
 ## Connect with Me
 
